@@ -1,0 +1,115 @@
+
+/* General Website Styling */
+
+body {
+    font-family: 'Courier New', monospace;
+    background-color: #EBEBD8;
+}
+
+/* Heading Styling */
+
+h1, h2, h3, h4, h5, h6 {
+    color: rgb(27, 151, 97);
+}
+
+/* Navigation Bar */
+
+nav {
+    background-color: olivedrab;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Text Styling */
+
+#id1 {
+    color: rgb(27, 151, 97);
+}
+
+#id2,
+#id3 {
+    color: rgb(255, 192, 1);
+}
+
+.text-bold {
+    font-weight: bold;
+}
+
+.Italic {
+    font-style: italic;
+}
+
+.highlight-text {
+    color: rgb(255, 192, 1);
+}
+
+/* Card Styling */
+
+.card {
+    border: 1px solid red;
+    border-radius: 4px;
+    width: 200px;
+    text-align: center;
+    margin: 15px 0;
+}
+
+.card-name,
+.card-profession {
+    font-weight: bold;
+}
+
+.card-actor .card-name {
+    color: rgb(27, 151, 97);
+}
+
+.card-actress .card-name {
+    color: rgb(255, 192, 1);
+}
+
+/* Image Styling */
+
+.homepage-image {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* YouTube Video */
+
+.video-container {
+    width: 100%;
+    max-width: 560px;
+    aspect-ratio: 16 / 9;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Button Styling */
+
+.about-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: olivedrab;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.about-button:hover {
+    background-color: darkolivegreen;
+}

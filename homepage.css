@@ -1,0 +1,57 @@
+
+/* Homepage Styling */
+
+h1,
+h2 {
+    text-align: center;
+}
+
+/* Calendar Styling */
+
+.calendar {
+    border-collapse: collapse;
+    width: 95%;
+    max-width: 800px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.calendar th,
+.calendar td {
+    border: 1px solid black;
+    padding: 12px;
+}
+
+/* Calendar Header */
+
+.calendar th {
+    background-color: olivedrab;
+    color: white;
+    font-weight: bold;
+}
+
+/* Calendar Dates */
+
+.calendar td {
+    background-color: white;
+}
+
+/* Hover Effect */
+
+.calendar td:hover {
+    background-color: #EBEBD8;
+}
+
+/* Responsive Calendar */
+
+@media screen and (max-width: 600px) {
+    .calendar {
+        width: 100%;
+    }
+
+    .calendar th,
+    .calendar td {
+        padding: 6px;
+        font-size: 12px;
+    }
+}
