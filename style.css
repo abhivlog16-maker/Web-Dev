@@ -6,13 +6,13 @@ body {
     background-color: #EBEBD8;
 }
 
-/* Heading Styling */
+
 
 h1, h2, h3, h4, h5, h6 {
     color: rgb(27, 151, 97);
 }
 
-/* Navigation Bar */
+
 
 nav {
     background-color: olivedrab;
@@ -31,7 +31,7 @@ nav a:hover {
     color: yellow;
 }
 
-/* Text Styling */
+
 
 #id1 {
     color: rgb(27, 151, 97);
@@ -54,7 +54,7 @@ nav a:hover {
     color: rgb(255, 192, 1);
 }
 
-/* Card Styling */
+
 
 .card {
     border: 1px solid red;
@@ -77,7 +77,7 @@ nav a:hover {
     color: rgb(255, 192, 1);
 }
 
-/* Image Styling */
+
 
 .homepage-image {
     width: 200px;
@@ -85,7 +85,7 @@ nav a:hover {
     object-fit: cover;
 }
 
-/* YouTube Video */
+
 
 .video-container {
     width: 100%;
@@ -99,7 +99,7 @@ nav a:hover {
     border: none;
 }
 
-/* Button Styling */
+
 
 .about-button {
     display: inline-block;
@@ -112,4 +112,62 @@ nav a:hover {
 
 .about-button:hover {
     background-color: darkolivegreen;
+}
+
+/* Footer */
+
+.site-footer {
+    margin-top: 40px;
+}
+
+.footer-wave {
+    display: block;
+    width: 100%;
+    height: 60px;
+}
+
+.footer-content {
+    background-color: olivedrab;
+    color: white;
+    text-align: center;
+    padding: 20px 15px 30px;
+}
+
+.footer-icons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 15px;
+}
+
+.footer-icons a {
+    color: white;
+}
+
+.footer-icons a:hover {
+    color: yellow;
+}
+
+.footer-icons svg {
+    width: 28px;
+    height: 28px;
+}
+
+.footer-content .heart {
+    width: 16px;
+    height: 16px;
+    color: red;
+    vertical-align: middle;
+}
+
+.footer-icons .icon-instagram:hover {
+    color: #E1306C;
+}
+
+.footer-icons .icon-facebook:hover {
+    color: #1877F2;
+}
+
+.footer-icons .icon-whatsapp:hover {
+    color: #25D366;
 }

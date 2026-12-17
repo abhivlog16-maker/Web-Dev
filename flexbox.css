@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box{
+background-color: red;
+height: 150px;
+width: 150px;
+margin: 10px;
+color: white;
+font-size: 20px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.boxwrapper{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}

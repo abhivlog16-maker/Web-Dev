@@ -1,0 +1,74 @@
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color: olivedrab;
+    font-family: 'Courier New', monospace;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: white;
+}
+
+/* White circle behind the logo so the black symbol is visible on olive */
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: white;
+    background-image: url("images/logo.jpeg");
+    background-size: 210px 210px;
+    background-position: -80px -64px;
+    background-repeat: no-repeat;
+    border: 2px solid rgb(255, 192, 1);
+}
+
+.logo-text {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Menu list */
+.navbar .nav-menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s, border-color 0.3s;
+}
+
+/* Hover effect */
+.nav-menu a:hover {
+    color: yellow;
+    border-bottom-color: yellow;
+}
+
+/* Small screens */
+@media screen and (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .navbar .nav-menu {
+        gap: 15px;
+    }
+}

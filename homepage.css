@@ -1,12 +1,12 @@
 
-/* Homepage Styling */
+
 
 h1,
 h2 {
     text-align: center;
 }
 
-/* Calendar Styling */
+
 
 .calendar {
     border-collapse: collapse;
@@ -22,7 +22,6 @@ h2 {
     padding: 12px;
 }
 
-/* Calendar Header */
 
 .calendar th {
     background-color: olivedrab;
@@ -30,19 +29,16 @@ h2 {
     font-weight: bold;
 }
 
-/* Calendar Dates */
 
 .calendar td {
     background-color: white;
 }
 
-/* Hover Effect */
 
 .calendar td:hover {
     background-color: #EBEBD8;
 }
 
-/* Responsive Calendar */
 
 @media screen and (max-width: 600px) {
     .calendar {
